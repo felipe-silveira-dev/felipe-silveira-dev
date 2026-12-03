@@ -1,5 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title"><title id="title">Current engineering focus</title>
-<rect x="12" y="12" width="1176" height="226" rx="18" fill="#f1f6f3" stroke="#cbd9d0"/><text x="42" y="52" fill="#168653" font-family="monospace" font-size="13" letter-spacing="2">CURRENT FOCUS / 2026</text>
+<style>
+@keyframes statusPulse{0%,100%{opacity:1;r:5}50%{opacity:.45;r:7}}
+.status-dot{animation:statusPulse 2.8s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.status-dot{animation:none}}
+</style>
+<rect x="12" y="12" width="1176" height="226" rx="18" fill="#f1f6f3" stroke="#cbd9d0"/><circle class="status-dot" cx="1156" cy="47" r="5" fill="#168653"/><text x="42" y="52" fill="#168653" font-family="monospace" font-size="13" letter-spacing="2">CURRENT FOCUS / 2026</text>
 <path d="M400 78V210M800 78V210" stroke="#cbd9d0"/>
 <g font-family="Arial, Helvetica, sans-serif"><text x="42" y="103" fill="#17231c" font-size="22" font-weight="700">01 / Vinyl POS</text><text x="42" y="137" fill="#52645a" font-size="16">Modular backend architecture,</text><text x="42" y="162" fill="#52645a" font-size="16">domain modeling and data integrity.</text><text x="42" y="202" fill="#168653" font-family="monospace" font-size="13">NestJS · React · PostgreSQL</text>
 <text x="440" y="103" fill="#17231c" font-size="22" font-weight="700">02 / Computer science</text><text x="440" y="137" fill="#52645a" font-size="16">Operating systems, virtual memory,</text><text x="440" y="162" fill="#52645a" font-size="16">threads and computer architecture.</text><text x="440" y="202" fill="#2378a5" font-family="monospace" font-size="13">Systems fundamentals</text>
