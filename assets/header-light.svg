@@ -5,9 +5,9 @@
 <path d="M12 68H1188" stroke="#c5d2ca"/><circle cx="42" cy="40" r="6" fill="#e05b52"/><circle cx="64" cy="40" r="6" fill="#d69b20"/><circle cx="86" cy="40" r="6" fill="#258c52"/>
 <text x="600" y="45" text-anchor="middle" fill="#64746b" font-family="monospace" font-size="13">felipe@linux: ~/profile</text>
 <text x="58" y="125" fill="#168653" font-family="monospace" font-size="19">$ whoami</text>
-<text x="58" y="183" fill="#17231c" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="1">FELIPE SILVEIRA</text>
-<text x="60" y="222" fill="#34483c" font-family="Arial, Helvetica, sans-serif" font-size="23">Software Engineer</text>
-<text x="60" y="270" fill="#607168" font-family="monospace" font-size="17">Backend engineering  /  Software architecture  /  Systems</text>
+<text x="58" y="183" fill="#17231c" font-family="Arial, Helvetica, sans-serif" font-family="monospace" font-size="29" font-weight="500" letter-spacing="0">felipe-silveira</text>
+<text x="60" y="222" fill="#34483c" font-family="Arial, Helvetica, sans-serif" font-size="21">Full Stack Engineer</text>
+
 <text x="60" y="305" fill="#168653" font-family="monospace" font-size="14">4+ years building software <tspan fill="#87968d">·</tspan> Brazil</text>
 <path d="M1030 135l28 28-28 28M1080 135l-28 28 28 28" fill="none" stroke="#168653" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
 <text x="1105" y="235" text-anchor="middle" fill="#839188" font-family="monospace" font-size="12">010010</text>
