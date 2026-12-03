@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Felipe Silveira — Software Engineer</title><desc id="desc">Terminal-inspired profile header with backend engineering, software architecture and systems interests.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d13"/><stop offset="1" stop-color="#151c26"/></linearGradient><radialGradient id="glow"><stop stop-color="#39d98a" stop-opacity=".20"/><stop offset="1" stop-color="#39d98a" stop-opacity="0"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#263341" stroke-width=".7" opacity=".45"/></pattern></defs>
+<rect x="12" y="12" width="1176" height="316" rx="22" fill="url(#bg)" stroke="#2a3948"/><rect x="12" y="12" width="1176" height="316" rx="22" fill="url(#grid)"/><circle cx="1010" cy="160" r="260" fill="url(#glow)"/>
+<path d="M12 68H1188" stroke="#2a3948"/><circle cx="42" cy="40" r="6" fill="#ff6058"/><circle cx="64" cy="40" r="6" fill="#ffbd2e"/><circle cx="86" cy="40" r="6" fill="#28c840"/>
+<text x="600" y="45" text-anchor="middle" fill="#82909e" font-family="monospace" font-size="13">felipe@linux: ~/profile</text>
+<text x="58" y="125" fill="#39d98a" font-family="monospace" font-size="19">$ whoami</text>
+<text x="58" y="183" fill="#f0f4f8" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="1">FELIPE SILVEIRA</text>
+<text x="60" y="222" fill="#d1dae3" font-family="Arial, Helvetica, sans-serif" font-size="23">Software Engineer</text>
+<text x="60" y="270" fill="#8fa0af" font-family="monospace" font-size="17">Backend engineering  /  Software architecture  /  Systems</text>
+<text x="60" y="305" fill="#39d98a" font-family="monospace" font-size="14">4+ years building software <tspan fill="#7b8996">·</tspan> Brazil</text>
+<path d="M1030 135l28 28-28 28M1080 135l-28 28 28 28" fill="none" stroke="#39d98a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<text x="1105" y="235" text-anchor="middle" fill="#657585" font-family="monospace" font-size="12">010010</text>
+</svg>
