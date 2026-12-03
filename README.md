@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/header-dark.svg">
-  <img alt="Felipe Silveira — Software Engineer | Backend engineering, software architecture and systems" src="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img alt="Felipe Silveira — Software Engineer | Backend engineering, software architecture and systems" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -9,13 +9,13 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/bento-dark.svg">
-  <img alt="Professional experience, technology stack, engineering interests and Vinyl POS project" src="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/bento-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
+  <img alt="Professional experience, technology stack, engineering interests and Vinyl POS project" src="./assets/bento-light.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/focus-dark.svg">
-  <img alt="Current focus: Vinyl POS, computer science fundamentals and AI-assisted engineering" src="https://raw.githubusercontent.com/felipe-silveira-dev/felipe-silveira-dev/main/assets/focus-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg">
+  <img alt="Current focus: Vinyl POS, computer science fundamentals and AI-assisted engineering" src="./assets/focus-light.svg" width="100%">
 </picture>
 
 <details>
