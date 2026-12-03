@@ -3,21 +3,26 @@
 <style>
 @keyframes cursorBlink{0%,48%{opacity:1}49%,100%{opacity:0}}
 @keyframes glowPulse{0%,100%{opacity:.72}50%{opacity:1}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
 @keyframes arrowDrift{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.fade-up{opacity:0;animation:fadeInUp .9s ease-out forwards}
+.fade-in{opacity:0;animation:fadeIn 1.1s ease-out forwards}
+.terminal-label{animation-delay:.15s}.whoami{animation-delay:.35s}.name{animation-delay:.55s}.role{animation-delay:.8s}.tagline{animation-delay:1.05s}.binary{animation-delay:1.25s}
 .cursor{animation:cursorBlink 1.05s steps(2,start) infinite}
 .glow{animation:glowPulse 5s ease-in-out infinite}
 .arrows{animation:arrowDrift 3.8s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.cursor,.glow,.arrows{animation:none}}
+@media(prefers-reduced-motion:reduce){.cursor,.glow,.arrows{animation:none}.fade-up,.fade-in{opacity:1;animation:none}}
 </style>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7faf8"/><stop offset="1" stop-color="#e8f0ec"/></linearGradient><radialGradient id="glow"><stop stop-color="#168653" stop-opacity=".16"/><stop offset="1" stop-color="#168653" stop-opacity="0"/></radialGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cbd8d1" stroke-width=".7" opacity=".7"/></pattern></defs>
 <rect x="12" y="12" width="1176" height="316" rx="22" fill="url(#bg)" stroke="#c5d2ca"/><rect x="12" y="12" width="1176" height="316" rx="22" fill="url(#grid)"/><circle class="glow" cx="1010" cy="160" r="260" fill="url(#glow)"/>
 <path d="M12 68H1188" stroke="#c5d2ca"/><circle cx="42" cy="40" r="6" fill="#e05b52"/><circle cx="64" cy="40" r="6" fill="#d69b20"/><circle cx="86" cy="40" r="6" fill="#258c52"/>
-<text x="600" y="45" text-anchor="middle" fill="#64746b" font-family="monospace" font-size="13">felipe@linux: ~/profile</text>
-<text x="58" y="125" fill="#168653" font-family="monospace" font-size="19">$ whoami</text><rect class="cursor" x="158" y="109" width="9" height="19" rx="1" fill="#39d98a"/>
-<text x="58" y="183" fill="#17231c" font-family="monospace" font-size="29" font-weight="500" letter-spacing="0">felipe-silveira</text>
-<text x="60" y="222" fill="#34483c" font-family="Arial, Helvetica, sans-serif" font-size="21">Full Stack Engineer</text>
+<text class="fade-in terminal-label" x="600" y="45" text-anchor="middle" fill="#64746b" font-family="monospace" font-size="13">felipe@linux: ~/profile</text>
+<text class="fade-up whoami" x="58" y="125" fill="#168653" font-family="monospace" font-size="19">$ whoami</text><rect class="cursor" x="158" y="109" width="9" height="19" rx="1" fill="#39d98a"/>
+<text class="fade-up name" x="58" y="183" fill="#17231c" font-family="monospace" font-size="29" font-weight="500" letter-spacing="0">felipe-silveira</text>
+<text class="fade-up role" x="60" y="222" fill="#34483c" font-family="Arial, Helvetica, sans-serif" font-size="21">Full Stack Engineer</text>
 
-<text x="60" y="305" fill="#168653" font-family="monospace" font-size="14">4+ years building software <tspan fill="#87968d">·</tspan> Brazil</text>
+<text class="fade-up tagline" x="60" y="305" fill="#168653" font-family="monospace" font-size="14">4+ years building software <tspan fill="#87968d">·</tspan> Brazil</text>
 <path class="arrows" d="M1030 135l28 28-28 28M1080 135l-28 28 28 28" fill="none" stroke="#168653" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
-<text x="1105" y="235" text-anchor="middle" fill="#839188" font-family="monospace" font-size="12">010010</text>
+<text class="fade-in binary" x="1105" y="235" text-anchor="middle" fill="#839188" font-family="monospace" font-size="12">010010</text>
 </svg>
