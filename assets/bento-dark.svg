@@ -2,14 +2,17 @@
 <title id="title">Felipe Silveira — Engineering profile</title>
 <style>
 @keyframes cardReveal{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes numberPulse{0%,100%{opacity:1}50%{opacity:.72}}
+g>text{opacity:0;animation:fadeInUp .75s ease-out forwards}
+g>text:nth-of-type(1){animation-delay:.18s}g>text:nth-of-type(2){animation-delay:.28s}g>text:nth-of-type(3){animation-delay:.38s}g>text:nth-of-type(4){animation-delay:.48s}g>text:nth-of-type(5){animation-delay:.58s}g>text:nth-of-type(6){animation-delay:.68s}g>text:nth-of-type(7){animation-delay:.78s}g>text:nth-of-type(8){animation-delay:.88s}g>text:nth-of-type(9){animation-delay:.98s}g>text:nth-of-type(10){animation-delay:1.08s}g>text:nth-of-type(11){animation-delay:1.18s}g>text:nth-of-type(12){animation-delay:1.28s}
 g>rect{animation:cardReveal .8s ease-out both}
 g>rect:nth-of-type(2){animation-delay:.12s}
 g>rect:nth-of-type(3){animation-delay:.24s}
 g>rect:nth-of-type(4){animation-delay:.36s}
 g>rect:nth-of-type(5){animation-delay:.48s}
 .experience-number{animation:numberPulse 4s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){g>rect,.experience-number{animation:none}}
+@media(prefers-reduced-motion:reduce){g>rect,.experience-number,g>text{animation:none;opacity:1}}
 </style>
 <g font-family="Arial, Helvetica, sans-serif"><rect x="12" y="12" width="730" height="190" rx="18" fill="#111a23" stroke="#293746"/><text x="42" y="49" fill="#39d98a" font-family="monospace" font-size="13" letter-spacing="2">CURRENT WORK</text><text x="42" y="94" fill="#f0f4f8" font-size="29" font-weight="700">Eduzz · AlpaClass</text><text x="42" y="128" fill="#a6b4c0" font-size="17">Contributing to product development across backend services,</text><text x="42" y="154" fill="#a6b4c0" font-size="17">web applications, integrations and performance improvements.</text><text x="42" y="184" fill="#72cfa1" font-family="monospace" font-size="13">PHP · Laravel · TypeScript · Node.js · React</text>
 <rect x="760" y="12" width="428" height="190" rx="18" fill="#111a23" stroke="#293746"/><text x="790" y="49" fill="#8bd5ff" font-family="monospace" font-size="13" letter-spacing="2">EXPERIENCE</text><text class="experience-number" x="790" y="130" fill="#f0f4f8" font-size="72" font-weight="700">4+</text><text x="930" y="111" fill="#d6e0e8" font-size="21" font-weight="700">years</text><text x="930" y="141" fill="#a6b4c0" font-size="16">building software</text><text x="790" y="178" fill="#718392" font-family="monospace" font-size="13">Since 2022</text>
